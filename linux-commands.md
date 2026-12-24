@@ -12,7 +12,9 @@
 | strings | Extracts readable text from files |
 | base64 -d | Decodes Base64 data |
 | chmod | Changes file permissions |
-| whoami | Shows the current username |# Linux Commands - Week 2
+| whoami | Shows the current username |
+
+# Linux Commands - Week 2
 
 ## Basic Commands
 

@@ -15,14 +15,18 @@ automatic ZIP backups of a sample folder.
 2. Open the Linux-notes project directory.
 3. Run the following commands:
 
+```bash
 chmod u+x scripts/backup.sh
 ./scripts/backup.sh
+```
 
 ### Testing the Backup
 
-unzip -t backups/*.zip
+```bash
+unzip -t 'backups/*.zip'
+```
 
 ### Security
 
 Generated backup archives and log files are
-excluded from GitHub using .gitignore.# Linux-notes
+excluded from GitHub using .gitignore.
